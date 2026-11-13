@@ -283,7 +283,10 @@ footer a:hover{ color: var(--fg); }
   margin: 0;
 }
 .sshot a {
-  display: inline-block;
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
   border-radius: 28px;
   overflow: hidden;
   box-shadow: 0 18px 42px rgba(15,23,42,0.16);
@@ -317,8 +320,10 @@ footer a:hover{ color: var(--fg); }
     border-radius: 20px;
   }
   .sshot-grid{
-    grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 12px;
+  }
+  .sshot a{
+    border-radius: 14px;
   }
   .trust-strip span{
     width: 100%;

@@ -1,0 +1,77 @@
+- image: /assets/img/iphone-01@2x.png
+  thumbnail: /assets/img/iphone-01@2x.png
+  width: 295
+  height: 640
+  caption:
+    en: Main recording screen
+    de: Hauptbildschirm zur Aufzeichnung
+    fr: Écran principal d’enregistrement
+    it: Schermata principale di registrazione
+    nl: Hoofdscherm voor opnames
+    ru: Основной экран записи
+    zh-Hans: 主录制界面
+
+- image: /assets/img/iphone-02@2x.png
+  thumbnail: /assets/img/iphone-02@2x.png
+  width: 295
+  height: 640
+  caption:
+    en: Live ECG chart
+    de: Live-EKG-Diagramm
+    fr: Graphique ECG en direct
+    it: Grafico ECG live
+    nl: Live ECG-grafiek
+    ru: График ECG в реальном времени
+    zh-Hans: 实时 ECG 图表
+
+- image: /assets/img/ecg-live-review.jpg
+  thumbnail: /assets/img/ecg-live-review-thumb.jpg
+  width: 720
+  height: 1560
+  caption:
+    en: Live ECG review
+    de: Live-EKG-Rückschau
+    fr: Relecture ECG en direct
+    it: Revisione ECG live
+    nl: Live ECG terugkijken
+    ru: Просмотр предыдущих данных ECG
+    zh-Hans: 实时 ECG 回看
+
+- image: /assets/img/ecg-file-viewer.jpg
+  thumbnail: /assets/img/ecg-file-viewer-thumb.jpg
+  width: 720
+  height: 1560
+  caption:
+    en: Saved ECG file viewer
+    de: Dateibetrachter für EKG-Aufnahmen
+    fr: Lecteur des ECG sauvegardés
+    it: Visualizzatore degli ECG salvati
+    nl: Viewer voor opgeslagen ECG’s
+    ru: Просмотр сохранённых ECG
+    zh-Hans: 已保存 ECG 文件查看器
+
+- image: /assets/img/ecg-pdf-export.jpg
+  thumbnail: /assets/img/ecg-pdf-export-thumb.jpg
+  width: 720
+  height: 1560
+  caption:
+    en: 30-second ECG PDF export
+    de: 30 Sekunden EKG als PDF
+    fr: Export PDF de 30 secondes d’ECG
+    it: Esportazione PDF di 30 secondi di ECG
+    nl: PDF-export van 30 seconden ECG
+    ru: Экспорт 30 секунд ECG в PDF
+    zh-Hans: 30 秒 ECG PDF 导出
+
+- image: /assets/img/ecg-apple-health.jpg
+  thumbnail: /assets/img/ecg-apple-health-thumb.jpg
+  width: 720
+  height: 1560
+  caption:
+    en: Apple Health and export settings
+    de: Apple Health und Exporteinstellungen
+    fr: Apple Health et réglages d’export
+    it: Apple Health e impostazioni di esportazione
+    nl: Apple Health en exportinstellingen
+    ru: Apple Health и настройки экспорта
+    zh-Hans: Apple Health 与导出设置

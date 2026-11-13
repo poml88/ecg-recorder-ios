@@ -4,7 +4,7 @@ title_tagline: "ECG opnemen, terugkijken en exporteren"
 subtitle: "Neem Polar H10-data op, bekijk live en opgeslagen ECG’s en deel fragmenten van 30 seconden als PDF op iPhone en iPad."
 description: "Neem ECG, HR, RR en HRV op met Polar H10. Kijk live ECG terug, open opgeslagen opnames en exporteer geselecteerde ECG-fragmenten van 30 seconden als PDF en data als CSV en EDF."
 screenshots_string: "Schermafbeeldingen"
-screenshots_intro: "Twee belangrijke momenten van de app: het hoofdscherm voor opnames en de live ECG-grafiek."
+screenshots_intro: "Ontdek opnemen, live ECG terugkijken, opgeslagen opnames, PDF-export en Apple Health. Tik op een afbeelding om deze te vergroten."
 lang: nl
 permalink: /nl/
 ---

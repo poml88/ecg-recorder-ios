@@ -4,7 +4,7 @@ title_tagline: "Record, Review & Export ECG"
 subtitle: "Record Polar H10 data, review live and saved ECG, and share 30-second PDF excerpts on iPhone and iPad."
 description: "Record ECG, HR, RR and HRV with Polar H10. Review live ECG, reopen saved recordings, and export selected 30-second ECG excerpts as PDF, plus CSV and EDF data."
 screenshots_string: "Screenshots"
-screenshots_intro: "Two key moments of the app: the main recording screen and the live ECG chart."
+screenshots_intro: "Explore recording, live ECG review, saved recordings, PDF export, and Apple Health. Tap any screenshot to enlarge it."
 lang: en
 app_icon: "/assets/img/app-icon.png"
 permalink: /

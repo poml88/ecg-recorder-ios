@@ -4,7 +4,7 @@ title_tagline: "EKG aufzeichnen, ansehen und exportieren"
 subtitle: "Polar-H10-Daten aufzeichnen, Live-EKG und gespeicherte Aufnahmen ansehen und 30-Sekunden-Ausschnitte als PDF auf iPhone und iPad teilen."
 description: "EKG, HR, RR und HRV mit dem Polar H10 aufzeichnen. Live-EKG und gespeicherte Aufnahmen ansehen, ausgewählte 30-Sekunden-Ausschnitte als PDF sowie Daten als CSV und EDF exportieren."
 screenshots_string: "Bildschirmfotos"
-screenshots_intro: "Zwei wichtige Ansichten der App: der Hauptbildschirm für die Aufzeichnung und das Live-EKG-Diagramm."
+screenshots_intro: "Entdecken Sie Aufzeichnung, Live-EKG-Rückschau, gespeicherte Aufnahmen, PDF-Export und Apple Health. Tippen Sie auf ein Bild, um es zu vergrößern."
 lang: de
 permalink: /de/
 ---

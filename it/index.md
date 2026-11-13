@@ -4,7 +4,7 @@ title_tagline: "Registra, rivedi ed esporta l’ECG"
 subtitle: "Registra i dati del Polar H10, rivedi gli ECG live e salvati e condividi estratti di 30 secondi in PDF su iPhone e iPad."
 description: "Registra ECG, HR, RR e HRV con il Polar H10. Rivedi gli ECG live, riapri le registrazioni salvate ed esporta estratti di 30 secondi in PDF e dati in CSV ed EDF."
 screenshots_string: "Schermate"
-screenshots_intro: "Due momenti chiave dell’app: la schermata principale di registrazione e il grafico ECG in tempo reale."
+screenshots_intro: "Scopri la registrazione, la revisione ECG live, gli ECG salvati, l’esportazione PDF e Apple Health. Tocca una schermata per ingrandirla."
 lang: it
 permalink: /it/
 ---

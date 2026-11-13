@@ -1,22 +1,19 @@
 <section class="screenshots-section" aria-labelledby="screenshots-heading">
   <div class="screenshots-head">
     <h2 id="screenshots-heading">{{ page.screenshots_string | default: site.screenshots_string }}</h2>
-    <p>{{ page.screenshots_intro | default: "Two key moments of the app: the main recording screen and the live ECG chart." }}</p>
+    <p>{{ page.screenshots_intro | default: "Explore recording, live ECG review, saved recordings, PDF export, and Apple Health. Tap any screenshot to enlarge it." }}</p>
   </div>
 
   <div class="sshot-grid">
-  <figure class="sshot">
-    <a href="{{ '/assets/img/iphone-01@2x.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/assets/img/iphone-01.png' | relative_url }}" alt="ECG REcorder home screen" loading="lazy">
-    </a>
-    <figcaption>Main screen</figcaption>
-  </figure>
-
-  <figure class="sshot">
-    <a href="{{ '/assets/img/iphone-02@2x.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/assets/img/iphone-02.png' | relative_url }}" alt="ECG Recorder chart" loading="lazy">
-    </a>
-    <figcaption>Live chart</figcaption>
-  </figure>
+    {% assign screenshot_lang = page.lang | default: 'en' %}
+    {% for screenshot in site.data.screenshots %}
+    {% assign caption = screenshot.caption[screenshot_lang] | default: screenshot.caption.en %}
+    <figure class="sshot">
+      <a href="{{ screenshot.image | relative_url }}" target="_blank" rel="noopener">
+        <img src="{{ screenshot.thumbnail | relative_url }}" alt="{{ caption | escape }}" width="{{ screenshot.width }}" height="{{ screenshot.height }}" loading="lazy" decoding="async">
+      </a>
+      <figcaption>{{ caption | escape }}</figcaption>
+    </figure>
+    {% endfor %}
   </div>
 </section>

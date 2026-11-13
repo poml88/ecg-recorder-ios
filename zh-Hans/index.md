@@ -4,7 +4,7 @@ title_tagline: "记录、回看和导出 ECG"
 subtitle: "在 iPhone 和 iPad 上记录 Polar H10 数据，回看实时 ECG 和已保存的记录，并将 30 秒片段导出为 PDF 进行分享。"
 description: "使用 Polar H10 记录 ECG、HR、RR 和 HRV。回看实时 ECG、打开已保存的记录，将选定的 30 秒 ECG 片段导出为 PDF，并以 CSV 和 EDF 格式导出数据。"
 screenshots_string: "屏幕截图"
-screenshots_intro: "应用中的两个关键画面：主录制界面和实时 ECG 图表。"
+screenshots_intro: "了解录制、实时 ECG 回看、已保存的记录、PDF 导出和 Apple Health。轻点任意截图即可放大查看。"
 lang: zh-Hans
 permalink: /zh-Hans/
 ---
