@@ -1,8 +1,8 @@
 ---
 title: "Application d’enregistrement ECG pour Polar H10 (iOS)"
-title_tagline: "Export des données ECG, HR, RR et HRV"
-subtitle: "Enregistrez et exportez les données ECG, HR, RR et HRV avec le capteur de fréquence cardiaque Bluetooth Polar H10 et affichez des graphiques en direct sur iPhone et iPad."
-description: "Enregistrez un ECG avec le Polar H10. Exportez les données ECG, fréquence cardiaque (HR), intervalles RR et HRV en fichiers CSV, EDF, PDF et texte legacy, et visualisez des graphiques en direct sur iPhone et iPad."
+title_tagline: "Enregistrer, revoir et exporter un ECG"
+subtitle: "Enregistrez les données du Polar H10, revoyez les ECG en direct ou enregistrés et partagez des extraits de 30 secondes en PDF sur iPhone et iPad."
+description: "Enregistrez ECG, HR, RR et HRV avec le Polar H10. Revoyez les ECG en direct ou enregistrés et exportez des extraits de 30 secondes en PDF, ainsi que les données en CSV et EDF."
 screenshots_string: "Captures d’écran"
 screenshots_intro: "Deux vues clés de l’application : l’écran principal d’enregistrement et le graphique ECG en direct."
 lang: fr
@@ -11,7 +11,7 @@ permalink: /fr/
 
 <section class="landing-intro">
   <p class="eyebrow">Concue pour les utilisateurs du Polar H10 qui veulent exploiter leurs données sur iPhone et iPad</p>
-  <p class="lead">Enregistrez l’ECG, la fréquence cardiaque, les intervalles RR et la HRV avec le Polar H10. Suivez les données sur des graphiques en direct et exportez vos sessions en CSV, EDF, PDF et fichiers texte legacy.</p>
+  <p class="lead">Enregistrez l’ECG, la fréquence cardiaque, les intervalles RR et la HRV avec le Polar H10. Revenez sur l’ECG en direct pendant que l’enregistrement continue, rouvrez des enregistrements sauvegardés et partagez les 30 secondes qui vous intéressent en PDF.</p>
 
   <div class="value-grid">
     <div class="value-card">
@@ -19,12 +19,12 @@ permalink: /fr/
       <p>Capturez les données ECG, HR, RR et HRV du Polar H10 avec horodatages et temps écoulé.</p>
     </div>
     <div class="value-card">
-      <h3>Suivre les données en direct</h3>
-      <p>Affichez les graphiques ECG, HR, RR et HRV directement sur iPhone et iPad pendant l’enregistrement.</p>
+      <h3>Revoir les ECG en direct ou enregistrés</h3>
+      <p>Faites défiler et zoomez sur les cinq dernières minutes de l’ECG en direct, ou ouvrez un enregistrement sauvegardé dans le lecteur de fichiers intégré.</p>
     </div>
     <div class="value-card">
-      <h3>Exporter dans des formats utiles</h3>
-      <p>Ouvrez les enregistrements dans Numbers, Excel ou EDFbrowser, ou exportez un instantané PDF des 30 dernières secondes de la vue ECG en direct.</p>
+      <h3>Partager 30 secondes d’ECG en PDF</h3>
+      <p>Exportez l’ECG le plus récent ou un extrait choisi dans la relecture en direct ou un enregistrement sauvegardé. Conservez les sessions complètes en CSV, EDF et fichiers texte au format historique.</p>
     </div>
   </div>
 
@@ -32,7 +32,7 @@ permalink: /fr/
     <span>ECG à 130 Hz</span>
     <span>Export CSV, EDF et PDF</span>
     <span>Apple Health pour HR, RR et HRV</span>
-    <span>Graphiques en direct sur iPhone et iPad</span>
+    <span>Relecture en direct et lecteur de fichiers</span>
   </div>
 </section>
 
@@ -40,16 +40,32 @@ permalink: /fr/
 
 ## Pourquoi utiliser cette application
 
-* Enregistrer un ECG depuis le Polar H10 sans avoir besoin d’un Mac ou d’un PC.
-* Exporter les données dans des formats adaptés à l’analyse, au partage ou à l’archivage.
-* Suivre les tendances ECG, HR, RR et HRV en direct pendant une session.
-* Enregistrer des captures d’écran dans Photos et exporter les 30 dernières secondes de l’ECG sous forme de PDF A4.
+- Enregistrer un ECG depuis le Polar H10 sans avoir besoin d’un Mac ou d’un PC.
+- Exporter les données dans des formats adaptés à l’analyse, au partage ou à l’archivage.
+- Revoir les graphiques ECG, HR, RR et HRV pendant que l’enregistrement continue.
+- Rouvrir les ECG sauvegardés, passer d’un marqueur à l’autre et exporter des extraits choisis de 30 secondes en PDF.
+
+## Revoir les données sans interrompre l’enregistrement
+
+Touchez le bouton pause d’un graphique en direct pour examiner les données pendant que l’enregistrement continue en arrière-plan. Pour l’ECG, vous pouvez faire défiler et zoomer avec deux doigts sur une vue figée des cinq dernières minutes, régler la vitesse du papier et le gain d’amplitude, et repérer un instant avec le curseur central. Touchez le bouton lecture pour revenir au tracé en direct. Les graphiques HR, RR et HRV permettent aussi de faire défiler les données et de zoomer pendant la relecture.
+
+Placez des marqueurs pendant l’enregistrement, ou au niveau du curseur lors de la relecture ECG. Les marqueurs placés lors de la relecture sont sauvegardés dans l’enregistrement EDF+ s’ils se trouvent dans la période d’enregistrement en cours.
+
+## Ouvrir les ECG sauvegardés
+
+Le lecteur de fichiers intégré permet de parcourir les ECG stockés sur votre appareil ou dans iCloud Drive si cette option est activée. Ouvrez les enregistrements EDF, CSV ou TXT au format historique de l’application directement sur iPhone ou iPad, faites défiler le tracé, zoomez avec deux doigts et réglez le gain d’amplitude. Utilisez le curseur de position pour vous déplacer dans une session, ou les boutons précédent/suivant et la liste des marqueurs pour atteindre un marqueur.
+
+## Exporter les 30 secondes de votre choix
+
+Depuis le graphique ECG en direct, exportez directement les 30 dernières secondes. Pour choisir un passage antérieur, ouvrez la relecture en direct ou un enregistrement sauvegardé, placez le curseur central à l’instant souhaité, touchez **Choisir 30 s**, puis **Enregistrer PDF**. La sélection est centrée sur le curseur si possible et décalée vers l’intérieur près du début ou de la fin. Si moins de 30 secondes sont disponibles, elle utilise la durée disponible.
+
+Les PDF utilisent une grille ECG au format A4 à 25 mm/s et 10 mm/mV, prête à consulter, partager ou imprimer. Chaque PDF contient l’extrait choisi ; les enregistrements complets restent disponibles sous forme de fichiers de données pour une analyse ultérieure. L’export PDF nécessite un accès premium.
 
 ## Comment l’application fonctionne
 
 Connectez le Polar H10 en Bluetooth, démarrez un enregistrement et visualisez les données entrantes en direct sur iPhone ou iPad. L’application enregistre les données ECG, la fréquence cardiaque (HR) et les intervalles R-R (RR), et peut calculer la HRV à partir des intervalles RR acceptés. **La version minimale du firmware du H10 pour que l’ECG fonctionne est 3.0.35.**
 
-Si l'utilisateur dispose d'un abonnement actif « Enable premium features » (achat intégré), les enregistrements sont sauvegardés dans le dossier de l'application ECG Recorder dans l'app « Fichiers », avec un nom basé sur l'heure de début de l'enregistrement. L'ECG est exporté en `.csv`, `.edf` et en fichier texte ASCII legacy. La HR et le RR sont exportés en `.csv` ainsi qu'en fichiers texte ASCII legacy. La HRV est exportée en `.csv`. Les fichiers CSV incluent des horodatages locaux et les secondes écoulées, de sorte qu'il n'est généralement plus nécessaire de créer manuellement une colonne de temps séparée. Les fonctionnalités premium incluent aussi des graphiques en direct pour l'ECG, la HR, le RR et la HRV, ainsi que l'export PDF de la vue ECG en direct.
+Avec un accès premium obtenu par abonnement ou achat unique, les enregistrements sont sauvegardés dans le dossier de l’application ECG Recorder sur votre appareil ou dans iCloud Drive si cette option est activée, et sont accessibles dans l’app Fichiers. Les noms des fichiers sont basés sur l’heure de début de l’enregistrement. L’ECG est exporté en `.csv`, `.edf` et en fichier texte ASCII au format historique. La HR et les RR sont exportés en `.csv` ainsi qu’en fichiers texte ASCII au format historique. La HRV est exportée en `.csv`. Les fichiers CSV incluent des horodatages locaux et les secondes écoulées, ce qui évite généralement de créer manuellement une colonne de temps séparée. Les fonctionnalités premium incluent aussi les graphiques ECG, HR, RR et HRV en direct avec relecture, ainsi que l’export PDF depuis l’ECG en direct et les enregistrements sauvegardés.
 
 ## Export et analyse
 
@@ -58,7 +74,7 @@ Si l'utilisateur dispose d'un abonnement actif « Enable premium features » (ac
 * `RR` : intervalle battement par battement en millisecondes, exporté en `.csv` et texte ASCII legacy.
 * `HRV` : calculée à partir des intervalles RR acceptés et exportée en `.csv` avec RMSSD et SDNN.
 
-L’export CSV ECG contient des horodatages et les secondes écoulées. Les enregistrements ECG peuvent aussi être ouverts comme fichiers `.edf` dans [EDFbrowser](https://www.teuniz.net/edfbrowser). En outre, le graphique ECG en direct peut être exporté comme instantané PDF sur une grille ECG A4 (25 mm/s, 10 mm/mV), montrant les 30 dernières secondes d’ECG plutôt qu’un long export de session complète. Des [exemples de données ECG](/ecg-examples/examples.html) et des [vidéos de démonstration](/demo-video/videos.html) sont disponibles pour l’importation dans Apple Numbers et EDFbrowser.
+L’export CSV ECG contient des horodatages et les secondes écoulées. Ouvrez les enregistrements sauvegardés dans le lecteur de fichiers de l’application, ou utilisez les fichiers `.edf` dans [EDFbrowser](https://www.teuniz.net/edfbrowser) et les fichiers CSV dans Numbers ou Excel. Pour partager ou imprimer, exportez un extrait ECG de 30 secondes en PDF A4 depuis la relecture en direct ou le lecteur de fichiers, ou les 30 dernières secondes directement depuis le graphique en direct. Des [exemples de données ECG](/ecg-examples/examples.html) et des [vidéos de démonstration](/demo-video/videos.html) sont disponibles pour l’importation dans Apple Numbers et EDFbrowser.
 
 ## Support et contact de l'application
 
@@ -77,9 +93,9 @@ Regardez les vidéos de démonstration et les données d'exemple pour ouvrir les
 ### DONNÉES ECG
 
 Conformément aux spécifications, les données ECG sont enregistrées à une fréquence de 130 Hz (mon appareil fonctionne à 130.061 Hz) en microvolts (µV). Cela signifie qu'il y a une valeur toutes les 7,692 millisecondes (ms). Un enregistrement de 10 minutes contient environ 78000 valeurs. Lors de l'importation des données dans, par exemple, Microsoft Excel ou Apple Numbers, vous pouvez diviser toutes les valeurs ECG par 1000 pour obtenir des millivolts (mV). L'export CSV ECG contient déjà les colonnes `timestamp` et `elapsed_seconds`.
-Le bouton « Set marker » dans le graphique ECG en direct ajoute une valeur de 2000 µV aux données. Cette valeur est facilement visible sur un graphe ou trouvable en recherchant dans les données.
+Le bouton de marqueur du graphique ECG en direct ajoute un marqueur ponctuel : une valeur historique de 2000 µV dans les données CSV et TXT et une annotation dans l’EDF+. Les marqueurs apparaissent sous forme de drapeaux dans la relecture en direct et le lecteur de fichiers. Un marqueur placé au curseur pendant la relecture est sauvegardé uniquement en EDF+, sans modifier les échantillons ECG existants.
 
-Les enregistrements ECG sont également exportés directement en fichiers `.edf`, qui peuvent être ouverts dans le logiciel open source [EDFbrowser](https://www.teuniz.net/edfbrowser). En outre, le graphique ECG en direct peut être exporté en PDF sur une grille ECG de format A4 (25 mm/s, 10 mm/mV), pratique pour l'affichage, le partage ou l'impression des 30 dernières secondes d’ECG. Quelques [exemples de données ECG](/ecg-examples/examples.html) et des [vidéos de démonstration](/demo-video/videos.html) pour l'importation dans Apple Numbers et EDFbrowser sont disponibles.
+Les enregistrements ECG sont aussi exportés directement en fichiers `.edf`, qui peuvent être ouverts dans le lecteur de fichiers de l’application ou dans le logiciel open source [EDFbrowser](https://www.teuniz.net/edfbrowser). L’export PDF couvre les 30 dernières secondes de l’ECG en direct ou un extrait choisi dans la relecture en direct ou un enregistrement sauvegardé, sur une grille ECG A4 (25 mm/s, 10 mm/mV). Des [exemples de données ECG](/ecg-examples/examples.html) et des [vidéos de démonstration](/demo-video/videos.html) sont disponibles pour l’importation dans Apple Numbers et EDFbrowser.
 
 ### DONNÉES HR
 

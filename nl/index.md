@@ -1,8 +1,8 @@
 ---
 title: "ECG Recorder-app voor Polar H10 (iOS)"
-title_tagline: "Exporteer ECG-, HR-, RR- en HRV-data"
-subtitle: "Neem ECG-, HR-, RR- en HRV-data op en exporteer die vanaf de Polar H10 Bluetooth-hartslagmeter, en bekijk live grafieken op iPhone en iPad."
-description: "Neem ECG op met Polar H10. Exporteer ECG-, hartslag- (HR), RR-interval- en HRV-data als CSV-, EDF-, PDF- en legacy tekstbestanden, en bekijk live grafieken op iPhone en iPad."
+title_tagline: "ECG opnemen, terugkijken en exporteren"
+subtitle: "Neem Polar H10-data op, bekijk live en opgeslagen ECG’s en deel fragmenten van 30 seconden als PDF op iPhone en iPad."
+description: "Neem ECG, HR, RR en HRV op met Polar H10. Kijk live ECG terug, open opgeslagen opnames en exporteer geselecteerde ECG-fragmenten van 30 seconden als PDF en data als CSV en EDF."
 screenshots_string: "Schermafbeeldingen"
 screenshots_intro: "Twee belangrijke momenten van de app: het hoofdscherm voor opnames en de live ECG-grafiek."
 lang: nl
@@ -11,7 +11,7 @@ permalink: /nl/
 
 <section class="landing-intro">
   <p class="eyebrow">Gemaakt voor Polar H10-gebruikers die hun data op iPhone en iPad willen gebruiken</p>
-  <p class="lead">Neem ECG, hartslag, RR-intervallen en HRV op met de Polar H10. Bekijk live grafieken in realtime en exporteer sessies als CSV, EDF, PDF en legacy tekstbestanden.</p>
+  <p class="lead">Neem ECG, hartslag, RR-intervallen en HRV op met de Polar H10. Kijk terug in het live ECG terwijl de opname doorgaat, open opgeslagen opnames opnieuw en deel de gewenste 30 seconden als PDF.</p>
 
   <div class="value-grid">
     <div class="value-card">
@@ -19,12 +19,12 @@ permalink: /nl/
       <p>Neem ECG-, HR-, RR- en HRV-data van de Polar H10 op met tijdstempels en verstreken tijd.</p>
     </div>
     <div class="value-card">
-      <h3>Bekijk alles live</h3>
-      <p>Volg live ECG-, HR-, RR- en HRV-grafieken direct op iPhone en iPad tijdens het opnemen.</p>
+      <h3>Bekijk live en opgeslagen ECG’s</h3>
+      <p>Scrol en zoom door de laatste vijf minuten van het live ECG of open een opgeslagen opname in de ingebouwde bestandsviewer.</p>
     </div>
     <div class="value-card">
-      <h3>Exporteer in bruikbare formaten</h3>
-      <p>Open opnames in Numbers, Excel of EDFbrowser, of exporteer een PDF-snapshot van de laatste 30 seconden van de live ECG-weergave.</p>
+      <h3>Deel 30 seconden ECG als PDF</h3>
+      <p>Exporteer het meest recente live ECG of een geselecteerd fragment uit de live terugblik of een opgeslagen opname. Bewaar volledige sessies als CSV, EDF en legacy tekstbestanden.</p>
     </div>
   </div>
 
@@ -32,22 +32,39 @@ permalink: /nl/
     <span>130 Hz ECG-opname</span>
     <span>CSV-, EDF- en PDF-export</span>
     <span>Apple Health voor HR, RR en HRV</span>
-    <span>Live grafieken op iPhone en iPad</span>
+    <span>Live terugkijken en bestandsviewer</span>
   </div>
 </section>
 
 {% include screenshots.html %}
 
 ## Waarom mensen deze app gebruiken
+
 - ECG opnemen van de Polar H10 zonder Mac of PC.
 - Data exporteren in formaten die handig zijn voor analyse, delen of archiveren.
-- Live trends van ECG, HR, RR en HRV bekijken tijdens een sessie.
-- Screenshots opslaan in Foto’s en indien nodig een PDF van de ECG-grafiek maken.
+- ECG-, HR-, RR- en HRV-grafieken terugkijken terwijl de opname doorgaat.
+- Opgeslagen ECG-opnames opnieuw bekijken, tussen markeringen springen en geselecteerde fragmenten van 30 seconden als PDF exporteren.
+
+## Terugkijken zonder de opname te onderbreken
+
+Tik op de pauzeknop in een live grafiek om de data te bekijken terwijl de opname op de achtergrond doorgaat. Bij ECG kun je door een vastgelegde weergave van de laatste vijf minuten scrollen, met twee vingers zoomen, de papiersnelheid en amplitudeversterking aanpassen en met de middelste cursor een moment vinden. Tik op de afspeelknop om terug te keren naar het live signaal. Ook HR-, RR- en HRV-grafieken ondersteunen scrollen en zoomen tijdens het terugkijken.
+
+Plaats markeringen tijdens de opname of bij de cursor tijdens het terugkijken van ECG. Markeringen die tijdens het terugkijken zijn geplaatst, worden in de EDF+-opname opgeslagen als ze binnen de lopende opname vallen.
+
+## Opgeslagen ECG-opnames openen
+
+Met de ingebouwde bestandsviewer blader je door ECG-opnames op je apparaat of in iCloud Drive als dit is ingeschakeld. Open de EDF-, CSV- of legacy TXT-opnames van de app rechtstreeks op iPhone of iPad, scrol door het signaal, zoom met twee vingers en pas de amplitudeversterking aan. Gebruik de positieschuifregelaar om door een sessie te bewegen of spring naar een markering met de knoppen vorige/volgende of de lijst met markeringen.
+
+## Exporteer de 30 seconden die je kiest
+
+Vanuit de live ECG-grafiek kun je de laatste 30 seconden rechtstreeks exporteren. Voor een eerder moment open je de live terugblik of een opgeslagen opname, verplaats je de middelste cursor naar het gewenste moment en tik je op **Select 30 s**, gevolgd door **Save PDF**. De selectie wordt waar mogelijk rond de cursor gecentreerd en verschuift bij het begin of einde naar binnen. Zijn er minder dan 30 seconden beschikbaar, dan wordt de beschikbare duur gebruikt.
+
+PDF’s gebruiken een A4-ECG-raster met 25 mm/s en 10 mm/mV, klaar om te bekijken, delen of afdrukken. Elke PDF bevat het geselecteerde fragment; volledige opnames blijven als databestanden beschikbaar voor verdere analyse. PDF-export vereist premiumtoegang.
 
 ## Hoe het werkt
 Verbind de Polar H10 via Bluetooth, start een opname en bekijk de binnenkomende data live op iPhone of iPad. De app registreert ECG-, hartslag- (HR) en R-R-intervaldata (RR) en kan HRV berekenen op basis van geaccepteerde RR-intervallen. **De minimale H10-firmware voor ECG is 3.0.35.**
 
-Als de gebruiker een actief abonnement "Enable premium features" heeft (in-app aankoop), worden opnames opgeslagen in de map van ECG Recorder in de app "Bestanden", met een bestandsnaam op basis van de starttijd van de opname. ECG wordt geëxporteerd als `.csv`, `.edf` en een legacy ASCII-tekstbestand. HR en RR worden geëxporteerd als `.csv` plus legacy ASCII-tekstbestanden. HRV wordt geëxporteerd als `.csv`. De CSV-bestanden bevatten lokale tijdstempels en verstreken seconden, waardoor het in de meeste gevallen niet nodig is om handmatig een aparte tijdkolom te maken. Premiumfuncties omvatten ook live grafieken van ECG, HR, RR en HRV, plus PDF-export van de live ECG-weergave.
+Met premiumtoegang via een abonnement of eenmalige aankoop worden opnames opgeslagen in de map van ECG Recorder op je apparaat of in iCloud Drive als dit is ingeschakeld, toegankelijk via de app Bestanden. Bestandsnamen zijn gebaseerd op de starttijd van de opname. ECG wordt geëxporteerd als `.csv`, `.edf` en een legacy ASCII-tekstbestand. HR en RR worden geëxporteerd als `.csv` en legacy ASCII-tekstbestanden. HRV wordt geëxporteerd als `.csv`. De CSV-bestanden bevatten lokale tijdstempels en verstreken seconden, waardoor je meestal geen aparte tijdkolom hoeft te maken. Premiumfuncties omvatten ook live ECG-, HR-, RR- en HRV-grafieken met terugkijken en PDF-export vanuit live ECG en opgeslagen opnames.
 
 ## Export en analyse
 - `ECG`: bemonsterd op ongeveer 130 Hz in microvolt (`uV`), geëxporteerd als `.csv`, `.edf` en legacy ASCII-tekst.
@@ -55,7 +72,7 @@ Als de gebruiker een actief abonnement "Enable premium features" heeft (in-app a
 - `RR`: slag-tot-slag-timing in milliseconden, geëxporteerd als `.csv` en legacy ASCII-tekst.
 - `HRV`: berekend uit geaccepteerde RR-intervallen en geëxporteerd als `.csv` met RMSSD en SDNN.
 
-De ECG CSV-export bevat tijdstempels en verstreken seconden. ECG-opnames kunnen ook als `.edf`-bestanden worden geopend in [EDFbrowser](https://www.teuniz.net/edfbrowser). Daarnaast kan de live ECG-grafiek worden geëxporteerd als een PDF-snapshot op een A4-ECG-raster (25 mm/s, 10 mm/mV), die de laatste 30 seconden van het ECG toont in plaats van een lange export van een volledige sessie. Er zijn ook [voorbeeld-ECG-data](/ecg-examples/examples.html) en [demo-video’s](/demo-video/videos.html) beschikbaar voor import in Apple Numbers en EDFbrowser.
+De ECG CSV-export bevat tijdstempels en verstreken seconden. Open opgeslagen opnames in de bestandsviewer van de app, of gebruik `.edf`-bestanden in [EDFbrowser](https://www.teuniz.net/edfbrowser) en CSV-bestanden in Numbers of Excel. Om te delen of af te drukken exporteer je een geselecteerd ECG-fragment van 30 seconden als A4-PDF vanuit de live terugblik of de bestandsviewer, of de laatste 30 seconden rechtstreeks vanuit de live grafiek. Er zijn [voorbeeld-ECG-data](/ecg-examples/examples.html) en [demo-video’s](/demo-video/videos.html) beschikbaar voor import in Apple Numbers en EDFbrowser.
 
 ## App-ondersteuning en contact
 Stuur een e-mail naar **ecg-recorder [ a t ] cmdline [ d o t ] net** voor alle vragen en opmerkingen. Of open een issue op [GitHub](https://github.com/poml88/ecg-recorder-ios).
@@ -70,9 +87,9 @@ Bekijk de demo-video’s en voorbeelddata voor het openen van opnames in Apple N
 
 ### ECG-DATA
 Volgens de specificaties wordt ECG-data verzameld met een snelheid van 130 Hz (mijn apparaat werkt op 130.061 Hz) in microvolt (µV). Dat betekent dat er elke 7,692 milliseconde (ms) één waarde is. Voor een opname van 10 minuten zijn dat ongeveer 78000 waarden. Bij het importeren van de data in bijvoorbeeld Microsoft Excel of Apple Numbers kun je alle ECG-waarden door 1000 delen om millivolt (mV) te krijgen. De ECG CSV-export bevat al de kolommen `timestamp` en `elapsed_seconds`.
-De knop "Set marker" in de live ECG-grafiek voegt een waarde van 2000 µV toe aan de data. Die waarde is eenvoudig zichtbaar in een grafiek of terug te vinden door de data te doorzoeken.
+De markeringsknop in de live ECG-grafiek voegt een puntmarkering toe, met een legacy waarde van 2000 µV in CSV- en TXT-data en een annotatie in EDF+. Markeringen verschijnen als vlaggetjes in de live terugblik en de bestandsviewer. Een markering die tijdens het terugkijken bij de cursor is geplaatst, wordt alleen in EDF+ opgeslagen, zonder bestaande ECG-meetwaarden te wijzigen.
 
-ECG-opnames worden ook direct geëxporteerd als `.edf`-bestanden, die kunnen worden geopend in de open source software [EDFbrowser](https://www.teuniz.net/edfbrowser). Daarnaast kan de live ECG-grafiek worden geëxporteerd als een PDF op een A4-raster in ECG-stijl (25 mm/s, 10 mm/mV), wat handig is voor het bekijken, delen of afdrukken van de laatste 30 seconden ECG. Er zijn ook [voorbeeld-ECG-data](/ecg-examples/examples.html) en [demo-video’s](/demo-video/videos.html) beschikbaar voor import in Apple Numbers en EDFbrowser.
+ECG-opnames worden ook rechtstreeks geëxporteerd als `.edf`-bestanden, die je kunt openen in de bestandsviewer van de app of in de opensourcesoftware [EDFbrowser](https://www.teuniz.net/edfbrowser). PDF-export omvat de laatste 30 seconden van het live ECG of een geselecteerd fragment uit de live terugblik of een opgeslagen opname, op een A4-ECG-raster (25 mm/s, 10 mm/mV). Er zijn [voorbeeld-ECG-data](/ecg-examples/examples.html) en [demo-video’s](/demo-video/videos.html) beschikbaar voor import in Apple Numbers en EDFbrowser.
 
 ### HR-DATA
 Er wordt ongeveer één HR-waarde (gemiddelde slagen per minuut, bpm) per seconde opgenomen. HR CSV-exporten bevatten lokale tijdstempels en verstreken seconden.

@@ -1,8 +1,8 @@
 ---
 title: "EKG Recorder App für Polar H10 (iOS)"
-title_tagline: "Export von EKG-, HR-, RR- und HRV-Daten"
-subtitle: "EKG-, HR-, RR- und HRV-Daten mit dem Polar H10 Bluetooth-Herzfrequenzsensor aufzeichnen und exportieren und Live-Diagramme auf iPhone und iPad anzeigen."
-description: "EKG mit dem Polar H10 aufzeichnen. EKG-, Herzfrequenz- (HR)-, RR-Intervall- und HRV-Daten als CSV-, EDF-, PDF- und Legacy-Textdateien exportieren und Live-Diagramme auf iPhone und iPad anzeigen."
+title_tagline: "EKG aufzeichnen, ansehen und exportieren"
+subtitle: "Polar-H10-Daten aufzeichnen, Live-EKG und gespeicherte Aufnahmen ansehen und 30-Sekunden-Ausschnitte als PDF auf iPhone und iPad teilen."
+description: "EKG, HR, RR und HRV mit dem Polar H10 aufzeichnen. Live-EKG und gespeicherte Aufnahmen ansehen, ausgewählte 30-Sekunden-Ausschnitte als PDF sowie Daten als CSV und EDF exportieren."
 screenshots_string: "Bildschirmfotos"
 screenshots_intro: "Zwei wichtige Ansichten der App: der Hauptbildschirm für die Aufzeichnung und das Live-EKG-Diagramm."
 lang: de
@@ -11,7 +11,7 @@ permalink: /de/
 
 <section class="landing-intro">
   <p class="eyebrow">Für Polar-H10-Nutzer, die ihre Daten auf iPhone und iPad verwenden möchten</p>
-  <p class="lead">Zeichnen Sie EKG, Herzfrequenz, RR-Intervalle und HRV mit dem Polar H10 auf. Verfolgen Sie die Daten in Live-Diagrammen und exportieren Sie Sitzungen als CSV-, EDF-, PDF- und Legacy-Textdateien.</p>
+  <p class="lead">Zeichnen Sie EKG, Herzfrequenz, RR-Intervalle und HRV mit dem Polar H10 auf. Sehen Sie sich frühere Abschnitte des Live-EKG an, während die Aufzeichnung weiterläuft, öffnen Sie gespeicherte Aufnahmen und teilen Sie die gewünschten 30 Sekunden als PDF.</p>
 
   <div class="value-grid">
     <div class="value-card">
@@ -19,12 +19,12 @@ permalink: /de/
       <p>Zeichnen Sie EKG-, HR-, RR- und HRV-Daten des Polar H10 mit Zeitstempeln und verstrichener Zeit auf.</p>
     </div>
     <div class="value-card">
-      <h3>Daten live verfolgen</h3>
-      <p>Beobachten Sie EKG-, HR-, RR- und HRV-Diagramme direkt auf iPhone und iPad während der Aufzeichnung.</p>
+      <h3>Live-EKG und gespeicherte Aufnahmen ansehen</h3>
+      <p>Scrollen und zoomen Sie durch die letzten fünf Minuten des Live-EKG oder öffnen Sie eine gespeicherte Aufnahme im integrierten Dateibetrachter.</p>
     </div>
     <div class="value-card">
-      <h3>In nützliche Formate exportieren</h3>
-      <p>Öffnen Sie Aufzeichnungen in Numbers, Excel oder EDFbrowser oder exportieren Sie einen PDF-Schnappschuss der letzten 30 Sekunden der Live-EKG-Ansicht.</p>
+      <h3>30 Sekunden EKG als PDF teilen</h3>
+      <p>Exportieren Sie das aktuelle Live-EKG oder einen ausgewählten Ausschnitt aus der Live-Rückschau oder einer gespeicherten Aufnahme. Vollständige Sitzungen bleiben als CSV-, EDF- und Legacy-Textdateien verfügbar.</p>
     </div>
   </div>
 
@@ -32,7 +32,7 @@ permalink: /de/
     <span>130-Hz-EKG-Aufzeichnung</span>
     <span>CSV-, EDF- und PDF-Export</span>
     <span>Apple Health für HR, RR und HRV</span>
-    <span>Live-Diagramme auf iPhone und iPad</span>
+    <span>Live-Rückschau und Dateibetrachter</span>
   </div>
 </section>
 
@@ -40,16 +40,32 @@ permalink: /de/
 
 ## Warum diese App verwendet wird
 
-* EKG mit dem Polar H10 direkt aufzeichnen, ohne Mac oder PC.
-* Daten in Formaten exportieren, die sich gut für Analyse, Weitergabe oder Archivierung eignen.
-* Live-Trends für EKG, HR, RR und HRV während einer Sitzung verfolgen.
-* Bildschirmfotos in Fotos sichern und die letzten 30 Sekunden des EKG als A4-PDF exportieren.
+- EKG mit dem Polar H10 direkt aufzeichnen, ohne Mac oder PC.
+- Daten in Formaten exportieren, die sich gut für Analyse, Weitergabe oder Archivierung eignen.
+- EKG-, HR-, RR- und HRV-Diagramme ansehen, während die Aufzeichnung weiterläuft.
+- Gespeicherte EKG-Aufnahmen erneut öffnen, zwischen Markierungen wechseln und ausgewählte 30-Sekunden-Ausschnitte als PDF exportieren.
+
+## Live-Rückschau ohne Unterbrechung der Aufzeichnung
+
+Tippen Sie im Live-Diagramm auf die Pause-Taste, um die Daten genauer anzusehen, während die Aufzeichnung im Hintergrund weiterläuft. Beim EKG können Sie durch eine Momentaufnahme der letzten fünf Minuten scrollen, mit zwei Fingern zoomen, Papiergeschwindigkeit und Amplitudenverstärkung anpassen und mit dem mittigen Cursor eine Stelle finden. Mit der Wiedergabe-Taste kehren Sie zum Live-EKG zurück. Auch HR-, RR- und HRV-Diagramme unterstützen Scrollen und Zoomen während der Rückschau.
+
+Setzen Sie Markierungen während der Aufzeichnung oder am Cursor in der EKG-Rückschau. In der Rückschau gesetzte Markierungen werden in der EDF+-Aufnahme gespeichert, sofern sie innerhalb der laufenden Aufzeichnung liegen.
+
+## Gespeicherte EKG-Aufnahmen öffnen
+
+Im integrierten Dateibetrachter finden Sie EKG-Aufnahmen auf Ihrem Gerät oder bei aktivierter Funktion in iCloud Drive. Öffnen Sie die EDF-, CSV- oder älteren TXT-Aufnahmen der App direkt auf iPhone oder iPad, scrollen und zoomen Sie durch die Kurve und passen Sie die Amplitudenverstärkung an. Mit dem Positionsregler wechseln Sie zu einer Stelle der Sitzung; über die Vor-/Zurück-Tasten oder die Markierungsliste springen Sie zu einer Markierung.
+
+## Die gewünschten 30 Sekunden exportieren
+
+Aus dem Live-EKG-Diagramm können Sie die letzten 30 Sekunden direkt exportieren. Für einen früheren Abschnitt öffnen Sie die Live-Rückschau oder eine gespeicherte Aufnahme, bewegen den mittigen Cursor zur gewünschten Stelle und tippen auf **30 s wählen**, dann auf **PDF speichern**. Die Auswahl liegt möglichst mittig um den Cursor und wird am Anfang oder Ende nach innen verschoben. Sind weniger als 30 Sekunden verfügbar, wird die vorhandene Dauer verwendet.
+
+PDFs verwenden ein A4-EKG-Raster mit 25 mm/s und 10 mm/mV zum Ansehen, Teilen oder Drucken. Jedes PDF enthält den ausgewählten Ausschnitt; vollständige Aufnahmen bleiben als Datendateien für weitere Analysen verfügbar. Für den PDF-Export ist Premium-Zugang erforderlich.
 
 ## So funktioniert die App
 
 Verbinden Sie den Polar H10 per Bluetooth, starten Sie eine Aufzeichnung und verfolgen Sie die eingehenden Daten live auf iPhone oder iPad. Die App zeichnet EKG-, Herzfrequenz- (HR) und R-R-Intervall-Daten (RR) auf und kann aus akzeptierten RR-Intervallen außerdem HRV berechnen. **Für das EKG ist eine Mindest-Firmware-Version des H10 von 3.0.35 erforderlich.**
 
-Wenn der Nutzer ein aktives Abonnement „Enable premium features“ (In-App-Kauf) hat, werden die Aufzeichnungen im Verzeichnis der ECG Recorder App in der App „Dateien“ gespeichert, wobei der Dateiname auf dem Startzeitpunkt der Aufzeichnung basiert. EKG wird als `.csv`, `.edf` und als Legacy-ASCII-Textdatei exportiert. HR und RR werden als `.csv` sowie als Legacy-ASCII-Textdateien exportiert. HRV wird als `.csv` exportiert. Die CSV-Dateien enthalten lokale Zeitstempel und verstrichene Sekunden, sodass in den meisten Fällen keine separate Zeitspalte mehr manuell erstellt werden muss. Zu den Premium-Funktionen gehören außerdem Live-Diagramme für EKG, HR, RR und HRV sowie der PDF-Export der Live-EKG-Ansicht.
+Mit Premium-Zugang durch ein Abonnement oder einen Einmalkauf werden Aufzeichnungen im Verzeichnis der ECG Recorder App auf Ihrem Gerät oder bei aktivierter Funktion in iCloud Drive gespeichert und sind in der App „Dateien“ zugänglich. Die Dateinamen basieren auf dem Startzeitpunkt der Aufzeichnung. EKG wird als `.csv`, `.edf` und als Legacy-ASCII-Textdatei exportiert. HR und RR werden als `.csv` sowie als Legacy-ASCII-Textdateien exportiert. HRV wird als `.csv` exportiert. Die CSV-Dateien enthalten lokale Zeitstempel und verstrichene Sekunden, sodass meist keine separate Zeitspalte manuell erstellt werden muss. Zu den Premium-Funktionen gehören außerdem Live-Diagramme für EKG, HR, RR und HRV mit Rückschau sowie der PDF-Export aus dem Live-EKG und gespeicherten Aufnahmen.
 
 ## Export und Analyse
 
@@ -58,7 +74,7 @@ Wenn der Nutzer ein aktives Abonnement „Enable premium features“ (In-App-Kau
 * `RR`: Schlag-zu-Schlag-Intervalle in Millisekunden, Export als `.csv` und Legacy-ASCII-Text.
 * `HRV`: aus akzeptierten RR-Intervallen berechnet, Export als `.csv` mit RMSSD und SDNN.
 
-Der EKG-CSV-Export enthält Zeitstempel und verstrichene Sekunden. EKG-Aufzeichnungen können außerdem als `.edf`-Dateien in [EDFbrowser](https://www.teuniz.net/edfbrowser) geöffnet werden. Zusätzlich kann das Live-EKG-Diagramm als PDF-Schnappschuss auf einem A4-EKG-Raster (25 mm/s, 10 mm/mV) exportiert werden, das die letzten 30 Sekunden des EKG zeigt und nicht für den Export langer kompletter Sitzungen gedacht ist. Einige [Beispiel-EKG-Daten](/ecg-examples/examples.html) und [Demo-Videos](/demo-video/videos.html) für den Import in Apple Numbers und EDFbrowser sind verfügbar.
+Der EKG-CSV-Export enthält Zeitstempel und verstrichene Sekunden. Öffnen Sie gespeicherte Aufnahmen im Dateibetrachter der App oder verwenden Sie `.edf`-Dateien in [EDFbrowser](https://www.teuniz.net/edfbrowser) und CSV-Dateien in Numbers oder Excel. Zum Teilen oder Drucken exportieren Sie einen ausgewählten 30-Sekunden-EKG-Ausschnitt aus der Live-Rückschau oder dem Dateibetrachter als A4-PDF oder die letzten 30 Sekunden direkt aus dem Live-Diagramm. Für den Import in Apple Numbers und EDFbrowser stehen [EKG-Beispieldaten](/ecg-examples/examples.html) und [Demo-Videos](/demo-video/videos.html) zur Verfügung.
 
 ## App-Support und Kontakt
 
@@ -77,9 +93,9 @@ Sehen Sie sich die Demo-Videos und Beispieldaten an, um Aufzeichnungen in Apple 
 ### EKG-DATEN
 
 Gemäß den Spezifikationen werden EKG-Daten mit einer Rate von 130 Hz erfasst (mein Gerät arbeitet mit 130.061 Hz) und in Mikrovolt (µV) gespeichert. Das bedeutet, dass alle 7,692 Millisekunden (ms) ein Wert vorliegt. Für eine 10-minütige Aufzeichnung sind das etwa 78000 Werte. Beim Import der Daten in z. B. Microsoft Excel oder Apple Numbers können Sie alle EKG-Werte durch 1000 teilen, um Millivolt (mV) zu erhalten. Der EKG-CSV-Export enthält bereits die Spalten `timestamp` und `elapsed_seconds`.
-Die Schaltfläche „Set marker“ im EKG-Live-Diagramm fügt den Daten einen Wert von 2000 µV hinzu. Dieser Wert ist in einem Diagramm leicht zu erkennen oder durch Suchen in den Daten zu finden.
+Die Markierungstaste im Live-EKG-Diagramm fügt eine Punktmarkierung hinzu: einen Legacy-Wert von 2000 µV in CSV- und TXT-Daten sowie eine Annotation in EDF+. Markierungen erscheinen als Fähnchen in der Live-Rückschau und im Dateibetrachter. Eine während der Rückschau am Cursor gesetzte Markierung wird nur in EDF+ gespeichert, ohne vorhandene EKG-Messwerte zu verändern.
 
-EKG-Aufzeichnungen werden außerdem direkt als `.edf`-Dateien exportiert und können in der Open-Source-Software [EDFbrowser](https://www.teuniz.net/edfbrowser) geöffnet werden. Zusätzlich kann das Live-EKG-Diagramm als PDF auf einem EKG-A4-Raster (25 mm/s, 10 mm/mV) exportiert werden, was praktisch zum Anzeigen, Teilen oder Drucken der letzten 30 Sekunden des EKG ist. Einige [Beispiel-EKG-Daten](/ecg-examples/examples.html) und [Demo-Videos](/demo-video/videos.html) für den Import in Apple Numbers und EDFbrowser sind verfügbar.
+EKG-Aufnahmen werden auch direkt als `.edf`-Dateien exportiert und lassen sich im Dateibetrachter der App oder in der Open-Source-Software [EDFbrowser](https://www.teuniz.net/edfbrowser) öffnen. Der PDF-Export umfasst die letzten 30 Sekunden des Live-EKG oder einen ausgewählten Ausschnitt aus der Live-Rückschau oder einer gespeicherten Aufnahme auf einem A4-EKG-Raster (25 mm/s, 10 mm/mV). Für den Import in Apple Numbers und EDFbrowser stehen [EKG-Beispieldaten](/ecg-examples/examples.html) und [Demo-Videos](/demo-video/videos.html) zur Verfügung.
 
 ### HR-DATEN
 

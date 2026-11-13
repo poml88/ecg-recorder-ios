@@ -1,8 +1,8 @@
 ---
 title: "适用于 Polar H10 的 ECG 记录应用 (iOS)"
-title_tagline: "导出 ECG、HR、RR 和 HRV 数据"
-subtitle: "通过 Polar H10 蓝牙心率传感器记录和导出 ECG、HR、RR 与 HRV 数据，并在 iPhone 和 iPad 上显示实时图表。"
-description: "使用 Polar H10 记录 ECG。将 ECG、心率 (HR)、RR 间期和 HRV 数据导出为 CSV、EDF、PDF 和旧版文本文件，并在 iPhone 和 iPad 上查看实时图表。"
+title_tagline: "记录、回看和导出 ECG"
+subtitle: "在 iPhone 和 iPad 上记录 Polar H10 数据，回看实时 ECG 和已保存的记录，并将 30 秒片段导出为 PDF 进行分享。"
+description: "使用 Polar H10 记录 ECG、HR、RR 和 HRV。回看实时 ECG、打开已保存的记录，将选定的 30 秒 ECG 片段导出为 PDF，并以 CSV 和 EDF 格式导出数据。"
 screenshots_string: "屏幕截图"
 screenshots_intro: "应用中的两个关键画面：主录制界面和实时 ECG 图表。"
 lang: zh-Hans
@@ -11,7 +11,7 @@ permalink: /zh-Hans/
 
 <section class="landing-intro">
   <p class="eyebrow">为希望在 iPhone 和 iPad 上使用 Polar H10 数据的用户而设计</p>
-  <p class="lead">使用 Polar H10 记录 ECG、心率、RR 间期和 HRV。通过实时图表查看数据，并将录制会话导出为 CSV、EDF、PDF 和旧版文本文件。</p>
+  <p class="lead">使用 Polar H10 记录 ECG、心率、RR 间期和 HRV。在录制继续进行的同时回看实时 ECG，重新打开已保存的记录，并将关注的 30 秒片段导出为 PDF 进行分享。</p>
 
   <div class="value-grid">
     <div class="value-card">
@@ -19,12 +19,12 @@ permalink: /zh-Hans/
       <p>记录来自 Polar H10 的 ECG、HR、RR 和 HRV 数据，并附带时间戳与已过时间。</p>
     </div>
     <div class="value-card">
-      <h3>实时查看数据</h3>
-      <p>录制过程中可直接在 iPhone 和 iPad 上查看 ECG、HR、RR 和 HRV 实时图表。</p>
+      <h3>回看实时和已保存的 ECG</h3>
+      <p>滚动和缩放查看最近五分钟的实时 ECG，或在内置文件查看器中打开已保存的记录。</p>
     </div>
     <div class="value-card">
-      <h3>导出为实用格式</h3>
-      <p>可在 Numbers、Excel 或 EDFbrowser 中打开录制结果，也可将实时 ECG 视图最近 30 秒导出为 PDF 快照。</p>
+      <h3>分享 30 秒 ECG PDF</h3>
+      <p>导出最新的实时 ECG，或从实时回看和已保存的记录中选择片段。完整录制数据可保存为 CSV、EDF 和旧版文本文件。</p>
     </div>
   </div>
 
@@ -32,7 +32,7 @@ permalink: /zh-Hans/
     <span>130 Hz ECG 采样</span>
     <span>CSV、EDF、PDF 导出</span>
     <span>支持将 HR、RR 和 HRV 导出到 Apple Health</span>
-    <span>iPhone 与 iPad 实时图表</span>
+    <span>实时回看与文件查看器</span>
   </div>
 </section>
 
@@ -40,16 +40,32 @@ permalink: /zh-Hans/
 
 ## 为什么用户会使用这个应用
 
-* 无需 Mac 或 PC，即可直接从 Polar H10 记录 ECG。
-* 以适合分析、分享或归档的格式导出数据。
-* 在录制过程中实时查看 ECG、HR、RR 和 HRV 的变化趋势。
-* 将截图保存到“照片”，并将最近 30 秒 ECG 导出为 A4 PDF。
+- 无需 Mac 或 PC，即可直接从 Polar H10 记录 ECG。
+- 以适合分析、分享或归档的格式导出数据。
+- 在录制继续进行的同时回看 ECG、HR、RR 和 HRV 图表。
+- 重新查看已保存的 ECG 记录，在标记之间跳转，并将选定的 30 秒片段导出为 PDF。
+
+## 回看数据，无需中断录制
+
+轻点实时图表中的暂停按钮，即可仔细查看数据，同时录制仍在后台继续。对于 ECG，您可以滚动和双指缩放查看最近五分钟数据的快照，调整走纸速度与振幅增益，并使用中央游标定位某一时刻。轻点播放按钮即可返回实时波形。HR、RR 和 HRV 图表也支持在回看时滚动和缩放。
+
+您可以在录制过程中设置标记，也可以在 ECG 回看时于游标位置添加标记。回看时添加的标记若位于当前录制范围内，就会保存到 EDF+ 记录中。
+
+## 打开已保存的 ECG 记录
+
+内置文件查看器可浏览存储在设备上，或启用 iCloud Drive 后存储在其中的 ECG 记录。直接在 iPhone 或 iPad 上打开本应用的 EDF、CSV 或旧版 TXT 记录，滚动查看波形、双指缩放并调整振幅增益。使用位置滑块浏览整段记录，或通过上一标记、下一标记按钮和标记列表跳转到某个标记。
+
+## 导出您选择的 30 秒
+
+您可以从实时 ECG 图表直接导出最近 30 秒。如需选择更早的片段，请进入实时回看或打开已保存的记录，将中央游标移至所需时刻，轻点 **选择30秒**，再轻点 **保存PDF**。选区会尽可能以游标为中心，靠近记录开头或结尾时会向内移动。如果可用数据不足 30 秒，则使用实际可用的时长。
+
+PDF 使用 A4 ECG 网格，走纸速度为 25 mm/s，增益为 10 mm/mV，便于查看、分享或打印。每份 PDF 包含选定的片段；完整记录仍可作为数据文件用于进一步分析。PDF 导出需要高级功能权限。
 
 ## 应用如何工作
 
 通过蓝牙连接 Polar H10，开始录制后，即可在 iPhone 或 iPad 上实时查看接收到的数据。本应用可记录 ECG、心率（HR）和 R-R 间期（RR）数据，并能根据被接受的 RR 间期计算 HRV。**ECG 功能要求 H10 固件版本至少为 3.0.35。**
 
-如果用户拥有有效的“Enable premium features”订阅（应用内购买），录制文件会保存到“文件”应用中 ECG Recorder 的文件夹内，文件名基于录制开始时间。ECG 可导出为 `.csv`、`.edf` 和旧版 ASCII 文本文件；HR 和 RR 可导出为 `.csv` 以及旧版 ASCII 文本文件；HRV 可导出为 `.csv`。CSV 文件包含本地时间戳和已过秒数，因此大多数情况下不再需要手动创建单独的时间列。高级功能还包括 ECG、HR、RR 和 HRV 的实时图表，以及实时 ECG 视图的 PDF 导出。
+通过订阅或一次性购买获得高级功能权限后，录制文件会保存到设备上的 ECG Recorder 应用文件夹，或在启用 iCloud Drive 后保存到其中，并可通过“文件”应用访问。文件名基于录制开始时间。ECG 可导出为 `.csv`、`.edf` 和旧版 ASCII 文本文件；HR 和 RR 可导出为 `.csv` 以及旧版 ASCII 文本文件；HRV 可导出为 `.csv`。CSV 文件包含本地时间戳和已过秒数，因此大多数情况下无需手动创建单独的时间列。高级功能还包括支持回看的 ECG、HR、RR 和 HRV 实时图表，以及从实时 ECG 和已保存记录中导出 PDF。
 
 ## 导出与分析
 
@@ -58,7 +74,7 @@ permalink: /zh-Hans/
 * `RR`：逐搏间期，单位为毫秒，可导出为 `.csv` 和旧版 ASCII 文本。
 * `HRV`：基于被接受的 RR 间期计算，可导出为包含 RMSSD 和 SDNN 的 `.csv`。
 
-ECG 的 CSV 导出包含时间戳和已过秒数。ECG 录制结果还可以作为 `.edf` 文件在 [EDFbrowser](https://www.teuniz.net/edfbrowser) 中打开。此外，实时 ECG 图表还可以导出为带有 A4 ECG 网格的 PDF 快照（25 mm/s，10 mm/mV），显示最近 30 秒 ECG，而不是长时间整段会话的 PDF 导出。一些可用于导入 Apple Numbers 和 EDFbrowser 的 [示例 ECG 数据](/ecg-examples/examples.html) 与 [演示视频](/demo-video/videos.html) 也可供参考。
+ECG 的 CSV 导出包含时间戳和已过秒数。您可以在应用内的文件查看器中打开已保存的记录，也可以在 [EDFbrowser](https://www.teuniz.net/edfbrowser) 中打开 `.edf` 文件，或在 Numbers、Excel 中打开 CSV 文件。如需分享或打印，可从实时回看或文件查看器中将选定的 30 秒 ECG 片段导出为 A4 PDF，也可以直接从实时图表导出最近 30 秒。另有可用于导入 Apple Numbers 和 EDFbrowser 的 [示例 ECG 数据](/ecg-examples/examples.html) 与 [演示视频](/demo-video/videos.html)。
 
 ## 应用支持与联系方式
 
@@ -77,9 +93,9 @@ ECG 的 CSV 导出包含时间戳和已过秒数。ECG 录制结果还可以作�
 ### ECG 数据
 
 根据规格，ECG 数据以 130 Hz 的采样率采集（我的设备实测为 130.061 Hz），单位为微伏（µV）。这意味着每 7.692 毫秒（ms）记录一个数值。10 分钟录制大约会产生 78000 个采样点。将数据导入 Microsoft Excel 或 Apple Numbers 等软件后，您可以将所有 ECG 数值除以 1000 转换为毫伏（mV）。ECG 的 CSV 导出已经包含 `timestamp` 和 `elapsed_seconds` 列。
-ECG 实时图表中的 “设置标记（Set marker）” 按钮会向数据中加入一个 2000 µV 的值。该值在图表中很容易看到，也可以通过在数据中搜索找到。
+实时 ECG 图表中的标记按钮会添加一个点标记，在 CSV 和 TXT 数据中以旧版 2000 µV 数值表示，在 EDF+ 中则包含注释。标记会在实时回看和文件查看器中显示为旗标。回看时在游标位置添加的标记仅保存到 EDF+，不会更改已有的 ECG 采样值。
 
-ECG 录制结果还会直接导出为 `.edf` 文件，可在开源软件 [EDFbrowser](https://www.teuniz.net/edfbrowser) 中打开。此外，实时 ECG 图表还可以导出为带有 ECG 样式 A4 网格的 PDF（25 mm/s，10 mm/mV），方便查看、分享或打印最近 30 秒的 ECG。一些可用于导入 Apple Numbers 和 EDFbrowser 的 [示例 ECG 数据](/ecg-examples/examples.html) 与 [演示视频](/demo-video/videos.html) 也可供参考。
+ECG 记录也会直接导出为 `.edf` 文件，可在应用内的文件查看器或开源软件 [EDFbrowser](https://www.teuniz.net/edfbrowser) 中打开。PDF 导出可包含最近 30 秒实时 ECG，或从实时回看及已保存记录中选定的片段，使用 A4 ECG 网格（25 mm/s，10 mm/mV）。另有可用于导入 Apple Numbers 和 EDFbrowser 的 [示例 ECG 数据](/ecg-examples/examples.html) 与 [演示视频](/demo-video/videos.html)。
 
 ### HR 数据
 

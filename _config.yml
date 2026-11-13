@@ -1,8 +1,8 @@
 
 # Site settings
 title: "ECG Recorder App for Polar H10 (iOS)"
-subtitle: "Record and export ECG, HR and RR data from the Polar H10 Bluetooth heart rate monitor and view a live chart on iPhone and iPad."
-description: "Record ECG with Polar H10. Export ECG, heart rate (HR) and RR interval data as text files and view a live chart on iPhone and iPad."
+subtitle: "Record Polar H10 data, review live and saved ECG, and share 30-second PDF excerpts on iPhone and iPad."
+description: "Record ECG, HR, RR and HRV with Polar H10. Review live ECG, reopen saved recordings, and export selected 30-second ECG excerpts as PDF, plus CSV and EDF data."
 url: "https://ecgh10.app"
 baseurl: ""
 screenshots_string: "Screenshots"

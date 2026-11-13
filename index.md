@@ -1,8 +1,8 @@
 ---
 title: "ECG Recorder App for Polar H10 (iOS)"
-title_tagline: "Export ECG, HR, RR & HRV Data"
-subtitle: "Record and export ECG, HR, RR, and HRV data from the Polar H10 Bluetooth heart rate monitor and view live charts on iPhone and iPad."
-description: "Record ECG with Polar H10. Export ECG, heart rate (HR), RR interval, and HRV data as CSV, EDF, PDF, and legacy text files, and view live charts on iPhone and iPad."
+title_tagline: "Record, Review & Export ECG"
+subtitle: "Record Polar H10 data, review live and saved ECG, and share 30-second PDF excerpts on iPhone and iPad."
+description: "Record ECG, HR, RR and HRV with Polar H10. Review live ECG, reopen saved recordings, and export selected 30-second ECG excerpts as PDF, plus CSV and EDF data."
 screenshots_string: "Screenshots"
 screenshots_intro: "Two key moments of the app: the main recording screen and the live ECG chart."
 lang: en
@@ -12,7 +12,7 @@ permalink: /
 
 <section class="landing-intro">
   <p class="eyebrow">Built for Polar H10 users who want their data on iPhone and iPad</p>
-  <p class="lead">Record ECG, heart rate, RR intervals, and HRV from the Polar H10. View live charts in real time and export sessions as CSV, EDF, PDF, and legacy text files.</p>
+  <p class="lead">Record ECG, heart rate, RR intervals, and HRV from the Polar H10. Look back through live ECG while recording continues, reopen saved recordings, and share the 30 seconds that matter as a PDF.</p>
 
   <div class="value-grid">
     <div class="value-card">
@@ -20,12 +20,12 @@ permalink: /
       <p>Record ECG, HR, RR, and HRV data from the Polar H10 with timestamps and elapsed time.</p>
     </div>
     <div class="value-card">
-      <h3>Watch it live</h3>
-      <p>Follow live ECG, HR, RR, and HRV charts directly on iPhone and iPad while recording.</p>
+      <h3>Review live and saved ECG</h3>
+      <p>Scroll and zoom through the last five minutes of live ECG or open a saved recording in the built-in file viewer.</p>
     </div>
     <div class="value-card">
-      <h3>Export in useful formats</h3>
-      <p>Open recordings in Numbers, Excel, EDFbrowser, or export a PDF snapshot of the last 30 seconds of the live ECG view.</p>
+      <h3>Share a 30-second ECG PDF</h3>
+      <p>Export the latest live ECG or a selected excerpt from live review or a saved recording. Keep full-session data as CSV, EDF, and legacy text files.</p>
     </div>
   </div>
 
@@ -33,22 +33,39 @@ permalink: /
     <span>130 Hz ECG capture</span>
     <span>CSV, EDF, PDF export</span>
     <span>Apple Health for HR, RR, and HRV</span>
-    <span>iPhone and iPad live charts</span>
+    <span>Live review and file viewer</span>
   </div>
 </section>
 
 {% include screenshots.html %}
 
 ## Why people use this app
+
 - Record ECG from the Polar H10 without needing a Mac or PC.
 - Export data in formats that work well for analysis, sharing, or archiving.
-- Review live trends for ECG, HR, RR, and HRV during a session.
-- Save screenshots to Photos and create a PDF of the ECG chart when needed.
+- Review ECG, HR, RR, and HRV charts while recording continues.
+- Revisit saved ECG recordings, jump between markers, and export selected 30-second excerpts as PDF.
+
+## Live review without interrupting recording
+
+Tap the pause button in a live chart to inspect the data while recording continues in the background. For ECG, you can scroll and pinch to zoom through a snapshot of the last five minutes, adjust the paper speed and amplitude gain, and use the centre cursor to locate a moment. Tap the play button to return to the live trace. HR, RR, and HRV charts also support scrolling and zooming during review.
+
+Set markers as you record, or place a marker at the cursor during ECG review. Markers placed during review are saved in the EDF+ recording when they fall within the active recording.
+
+## Open saved ECG recordings
+
+The built-in file viewer lets you browse ECG recordings stored on your device or in iCloud Drive when enabled. Open the app’s EDF, CSV, or legacy TXT recordings directly on iPhone or iPad, scroll through the waveform, pinch to zoom, and adjust the amplitude gain. Use the position slider to move through a session, or jump to a marker using the previous/next buttons or marker list.
+
+## Export the 30 seconds you choose
+
+From the live ECG chart, export the most recent 30 seconds directly. To choose an earlier moment, enter live review or open a saved recording, move the centre cursor to the moment you want, tap **Select 30 s**, then **Save PDF**. The selection is centred on the cursor where possible and shifts inward near the start or end. If fewer than 30 seconds are available, it uses the available duration.
+
+PDFs use an A4 ECG-style grid at 25 mm/s and 10 mm/mV, ready to view, share, or print. Each PDF contains the selected excerpt; full recordings remain available as data files for further analysis. PDF export requires premium access.
 
 ## How it works
 Connect the Polar H10 over Bluetooth, start a recording, and view the incoming data live on iPhone or iPad. The app records ECG, heart rate (HR), and R-R interval (RR) data and can calculate HRV from accepted RR intervals. **Minimum H10 firmware for ECG is 3.0.35.**
 
-If the user has an active subscription "Enable premium features" (IN-APP purchase), recordings are saved to the ECG Recorder App's directory in the "Files" app, with the file name based on the recording start time. ECG is exported as `.csv`, `.edf`, and a legacy ascii text file. HR and RR are exported as `.csv` plus legacy ascii text files. HRV is exported as `.csv`. The CSV files include local timestamps and elapsed seconds, so in most cases there is no need to create a separate time column manually. Premium features also include live charts of ECG, HR, RR, and HRV, plus PDF export of the live ECG view.
+With premium access through a subscription or one-time purchase, recordings are saved to the ECG Recorder App’s directory on your device or in iCloud Drive when enabled, accessible in the Files app. File names are based on the recording start time. ECG is exported as `.csv`, `.edf`, and a legacy ASCII text file. HR and RR are exported as `.csv` plus legacy ASCII text files. HRV is exported as `.csv`. The CSV files include local timestamps and elapsed seconds, so in most cases there is no need to create a separate time column manually. Premium features also include live charts of ECG, HR, RR, and HRV with review, plus PDF export from live ECG and saved recordings.
 
 ## Export and analysis
 - `ECG`: sampled at about 130 Hz in microvolts (`uV`), exported as `.csv`, `.edf`, and legacy ascii text.
@@ -56,7 +73,7 @@ If the user has an active subscription "Enable premium features" (IN-APP purchas
 - `RR`: beat-to-beat timing in milliseconds, exported as `.csv` and legacy ascii text.
 - `HRV`: calculated from accepted RR intervals and exported as `.csv` with RMSSD and SDNN.
 
-The ECG CSV export contains timestamps and elapsed seconds. ECG recordings can also be opened as `.edf` files in [EDFbrowser](https://www.teuniz.net/edfbrowser). In addition, the live ECG chart can be exported as a PDF snapshot on an A4 ECG-style grid (25 mm/s, 10 mm/mV), showing the last 30 seconds of ECG rather than a long full-session export. Some [sample ECG data](/ecg-examples/examples.html) and [demo videos](/demo-video/videos.html) are available for import into Apple Numbers and EDFbrowser.
+The ECG CSV export contains timestamps and elapsed seconds. Open saved recordings in the app’s file viewer, or use `.edf` files in [EDFbrowser](https://www.teuniz.net/edfbrowser) and CSV files in Numbers or Excel. For sharing or printing, export a selected 30-second ECG excerpt as an A4 PDF from live review or the file viewer, or export the latest 30 seconds directly from the live chart. Some [sample ECG data](/ecg-examples/examples.html) and [demo videos](/demo-video/videos.html) are available for import into Apple Numbers and EDFbrowser.
 
 ## App support and contact
 Please email **ecg-recorder [ a t ] cmdline [ d o t ] net** with all questions and comments. Or open an issue on [GitHub](https://github.com/poml88/ecg-recorder-ios).
@@ -71,9 +88,9 @@ Have a look at the demo videos and sample data for opening recordings in Apple N
 
 ### ECG DATA
 According to specifications ECG data is collected at a rate of 130 Hz (my device works at 130.061 Hz) in microvolts (µV). That means that there is one value every 7.692 milliseconds (ms). For a 10 minute recording that is about 78000 values. When importing the data into e.g. Microsoft Excel or Apple Numbers, you can divide all ECG values by 1000 to receive millivolts (mV). The ECG CSV export already contains timestamp and elapsed_seconds columns.
-The "Set marker" button in the ECG live chart adds a value of 2000 µV to the data. This value can be easily seen in a graph or found by searching through the data.
+The marker button in the live ECG chart adds a point marker, with a legacy value of 2000 µV in CSV and TXT data and an annotation in EDF+. Markers appear as flags in live review and the file viewer. A marker placed at the cursor during review is saved in EDF+ only, without changing existing ECG samples.
 
-ECG recordings are also exported directly as `.edf` files, which can be opened in the open source software [EDFbrowser](https://www.teuniz.net/edfbrowser). In addition, the live ECG chart can be exported as a PDF on an A4 ECG-style grid (25 mm/s, 10 mm/mV), which is convenient for viewing, sharing, or printing the last 30 seconds of ECG. Some [sample ECG data](/ecg-examples/examples.html) and [demo videos](/demo-video/videos.html) for import into Apple Numbers and EDFbrowser are available.
+ECG recordings are also exported directly as `.edf` files, which can be opened in the app’s file viewer or the open source software [EDFbrowser](https://www.teuniz.net/edfbrowser). PDF export covers the latest 30 seconds of live ECG or a selected excerpt from live review or a saved recording, on an A4 ECG-style grid (25 mm/s, 10 mm/mV). Some [sample ECG data](/ecg-examples/examples.html) and [demo videos](/demo-video/videos.html) for import into Apple Numbers and EDFbrowser are available.
 
 ### HR DATA
 There is about one HR value (average beats per minute, bpm) recorded per second. HR CSV exports include local timestamps and elapsed seconds.

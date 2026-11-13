@@ -1,8 +1,8 @@
 ---
 title: "App ECG Recorder per Polar H10 (iOS)"
-title_tagline: "Esporta dati ECG, HR, RR e HRV"
-subtitle: "Registra ed esporta dati ECG, HR, RR e HRV dal cardiofrequenzimetro Bluetooth Polar H10 e visualizza grafici in tempo reale su iPhone e iPad."
-description: "Registra ECG con Polar H10. Esporta dati ECG, frequenza cardiaca (HR), intervalli RR e HRV come file CSV, EDF, PDF e testo legacy, e visualizza grafici in tempo reale su iPhone e iPad."
+title_tagline: "Registra, rivedi ed esporta l’ECG"
+subtitle: "Registra i dati del Polar H10, rivedi gli ECG live e salvati e condividi estratti di 30 secondi in PDF su iPhone e iPad."
+description: "Registra ECG, HR, RR e HRV con il Polar H10. Rivedi gli ECG live, riapri le registrazioni salvate ed esporta estratti di 30 secondi in PDF e dati in CSV ed EDF."
 screenshots_string: "Schermate"
 screenshots_intro: "Due momenti chiave dell’app: la schermata principale di registrazione e il grafico ECG in tempo reale."
 lang: it
@@ -11,7 +11,7 @@ permalink: /it/
 
 <section class="landing-intro">
   <p class="eyebrow">Pensata per gli utenti Polar H10 che vogliono usare i propri dati su iPhone e iPad</p>
-  <p class="lead">Registra ECG, frequenza cardiaca, intervalli RR e HRV dal Polar H10. Visualizza i dati in tempo reale ed esporta le sessioni in CSV, EDF, PDF e file di testo legacy.</p>
+  <p class="lead">Registra ECG, frequenza cardiaca, intervalli RR e HRV dal Polar H10. Rivedi i dati ECG precedenti mentre la registrazione continua, riapri le registrazioni salvate e condividi in PDF i 30 secondi che ti interessano.</p>
 
   <div class="value-grid">
     <div class="value-card">
@@ -19,12 +19,12 @@ permalink: /it/
       <p>Acquisisci dati ECG, HR, RR e HRV dal Polar H10 con timestamp e tempo trascorso.</p>
     </div>
     <div class="value-card">
-      <h3>Osserva i dati in diretta</h3>
-      <p>Segui i grafici in tempo reale di ECG, HR, RR e HRV direttamente su iPhone e iPad durante la registrazione.</p>
+      <h3>Rivedi gli ECG live e salvati</h3>
+      <p>Scorri e ingrandisci gli ultimi cinque minuti dell’ECG live oppure apri una registrazione salvata nel visualizzatore di file integrato.</p>
     </div>
     <div class="value-card">
-      <h3>Esporta in formati utili</h3>
-      <p>Apri le registrazioni in Numbers, Excel o EDFbrowser, oppure esporta un’istantanea PDF degli ultimi 30 secondi della vista ECG live.</p>
+      <h3>Condividi 30 secondi di ECG in PDF</h3>
+      <p>Esporta l’ECG più recente o un estratto selezionato dalla revisione live o da una registrazione salvata. Conserva le sessioni complete in CSV, EDF e file di testo legacy.</p>
     </div>
   </div>
 
@@ -32,22 +32,39 @@ permalink: /it/
     <span>Acquisizione ECG a 130 Hz</span>
     <span>Esportazione CSV, EDF, PDF</span>
     <span>Apple Health per HR, RR e HRV</span>
-    <span>Grafici live su iPhone e iPad</span>
+    <span>Revisione live e visualizzatore di file</span>
   </div>
 </section>
 
 {% include screenshots.html %}
 
 ## Perché le persone usano questa app
+
 - Registrare ECG dal Polar H10 senza bisogno di Mac o PC.
 - Esportare i dati in formati adatti all’analisi, alla condivisione o all’archiviazione.
-- Controllare in tempo reale l’andamento di ECG, HR, RR e HRV durante una sessione.
-- Salvare schermate in Foto e creare un PDF del grafico ECG quando serve.
+- Rivedere i grafici ECG, HR, RR e HRV mentre la registrazione continua.
+- Riaprire gli ECG salvati, passare da un marcatore all’altro ed esportare estratti selezionati di 30 secondi in PDF.
+
+## Rivedi i dati senza interrompere la registrazione
+
+Tocca il pulsante pausa in un grafico live per esaminare i dati mentre la registrazione continua in background. Per l’ECG puoi scorrere e ingrandire con due dita una vista fissa degli ultimi cinque minuti, regolare la velocità della carta e il guadagno di ampiezza e usare il cursore centrale per individuare un momento. Tocca il pulsante di riproduzione per tornare al tracciato live. Anche i grafici HR, RR e HRV consentono di scorrere e ingrandire i dati durante la revisione.
+
+Imposta marcatori durante la registrazione oppure posiziona un marcatore sul cursore durante la revisione ECG. I marcatori inseriti durante la revisione vengono salvati nella registrazione EDF+ se rientrano nell’intervallo della registrazione in corso.
+
+## Apri gli ECG salvati
+
+Il visualizzatore di file integrato consente di sfogliare gli ECG sul dispositivo o in iCloud Drive, se abilitato. Apri le registrazioni EDF, CSV o TXT legacy dell’app direttamente su iPhone o iPad, scorri il tracciato, ingrandisci con due dita e regola il guadagno di ampiezza. Usa il cursore di posizione per spostarti nella sessione oppure raggiungi un marcatore con i pulsanti precedente/successivo o con l’elenco dei marcatori.
+
+## Esporta i 30 secondi che scegli
+
+Dal grafico ECG live puoi esportare direttamente gli ultimi 30 secondi. Per scegliere un momento precedente, entra nella revisione live o apri una registrazione salvata, sposta il cursore centrale sul momento desiderato e tocca **Select 30 s**, poi **Save PDF**. La selezione viene centrata sul cursore quando possibile e spostata verso l’interno in prossimità dell’inizio o della fine. Se sono disponibili meno di 30 secondi, viene usata la durata disponibile.
+
+I PDF usano una griglia ECG A4 a 25 mm/s e 10 mm/mV, pronta da visualizzare, condividere o stampare. Ogni PDF contiene l’estratto selezionato; le registrazioni complete restano disponibili come file di dati per ulteriori analisi. L’esportazione PDF richiede l’accesso premium.
 
 ## Come funziona
 Collega il Polar H10 via Bluetooth, avvia una registrazione e visualizza i dati in arrivo in tempo reale su iPhone o iPad. L’app registra ECG, frequenza cardiaca (HR) e intervalli R-R (RR) e può calcolare l’HRV dagli intervalli RR accettati. **La versione minima del firmware H10 per l’ECG è 3.0.35.**
 
-Se l’utente ha un abbonamento attivo "Enable premium features" (acquisto in-app), le registrazioni vengono salvate nella cartella dell’app ECG Recorder nell’app "File", con un nome basato sull’orario di avvio della registrazione. L’ECG viene esportato come `.csv`, `.edf` e file di testo ASCII legacy. HR e RR vengono esportati come `.csv` più file di testo ASCII legacy. L’HRV viene esportata come `.csv`. I file CSV includono timestamp locali e secondi trascorsi, quindi nella maggior parte dei casi non è necessario creare manualmente una colonna del tempo separata. Le funzioni premium includono anche grafici live di ECG, HR, RR e HRV, oltre all’esportazione PDF della vista ECG live.
+Con l’accesso premium tramite abbonamento o acquisto una tantum, le registrazioni vengono salvate nella cartella di ECG Recorder sul dispositivo o in iCloud Drive, se abilitato, e sono accessibili nell’app File. I nomi dei file si basano sull’ora di inizio della registrazione. L’ECG viene esportato come `.csv`, `.edf` e file di testo ASCII legacy. HR e RR vengono esportati come `.csv` e file di testo ASCII legacy. L’HRV viene esportata come `.csv`. I file CSV includono timestamp locali e secondi trascorsi, quindi in genere non serve creare manualmente una colonna del tempo separata. Le funzioni premium includono anche grafici live di ECG, HR, RR e HRV con revisione, oltre all’esportazione PDF dall’ECG live e dalle registrazioni salvate.
 
 ## Esportazione e analisi
 - `ECG`: campionato a circa 130 Hz in microvolt (`uV`), esportato come `.csv`, `.edf` e testo ASCII legacy.
@@ -55,7 +72,7 @@ Se l’utente ha un abbonamento attivo "Enable premium features" (acquisto in-ap
 - `RR`: intervallo battito per battito in millisecondi, esportato come `.csv` e testo ASCII legacy.
 - `HRV`: calcolata dagli intervalli RR accettati ed esportata come `.csv` con RMSSD e SDNN.
 
-L’esportazione CSV dell’ECG contiene timestamp e secondi trascorsi. Le registrazioni ECG possono anche essere aperte come file `.edf` in [EDFbrowser](https://www.teuniz.net/edfbrowser). Inoltre, il grafico ECG live può essere esportato come istantanea PDF su una griglia ECG formato A4 (25 mm/s, 10 mm/mV), che mostra gli ultimi 30 secondi di ECG invece di una lunga esportazione dell’intera sessione. Sono disponibili alcuni [dati ECG di esempio](/ecg-examples/examples.html) e [video dimostrativi](/demo-video/videos.html) per l’importazione in Apple Numbers ed EDFbrowser.
+L’esportazione CSV dell’ECG contiene timestamp e secondi trascorsi. Apri le registrazioni salvate nel visualizzatore di file dell’app oppure usa i file `.edf` in [EDFbrowser](https://www.teuniz.net/edfbrowser) e i CSV in Numbers o Excel. Per condividere o stampare, esporta un estratto ECG selezionato di 30 secondi in PDF A4 dalla revisione live o dal visualizzatore di file, oppure gli ultimi 30 secondi direttamente dal grafico live. Sono disponibili [dati ECG di esempio](/ecg-examples/examples.html) e [video dimostrativi](/demo-video/videos.html) per l’importazione in Apple Numbers ed EDFbrowser.
 
 ## Supporto e contatti
 Per domande o commenti, scrivi a **ecg-recorder [ a t ] cmdline [ d o t ] net**. In alternativa, apri una issue su [GitHub](https://github.com/poml88/ecg-recorder-ios).
@@ -70,9 +87,9 @@ Dai un’occhiata ai video dimostrativi e ai dati di esempio per aprire le regis
 
 ### DATI ECG
 Secondo le specifiche, i dati ECG vengono raccolti a una frequenza di 130 Hz (il mio dispositivo lavora a 130.061 Hz) in microvolt (µV). Ciò significa che c’è un valore ogni 7,692 millisecondi (ms). In una registrazione di 10 minuti si ottengono circa 78000 valori. Quando importi i dati in software come Microsoft Excel o Apple Numbers, puoi dividere tutti i valori ECG per 1000 per ottenere millivolt (mV). L’esportazione CSV dell’ECG contiene già le colonne `timestamp` ed `elapsed_seconds`.
-Il pulsante "Set marker" nel grafico ECG live aggiunge un valore di 2000 µV ai dati. Questo valore è facilmente visibile in un grafico o individuabile cercando nei dati.
+Il pulsante dei marcatori nel grafico ECG live aggiunge un marcatore puntuale, con un valore legacy di 2000 µV nei dati CSV e TXT e un’annotazione in EDF+. I marcatori appaiono come bandierine nella revisione live e nel visualizzatore di file. Un marcatore posizionato sul cursore durante la revisione viene salvato solo in EDF+, senza modificare i campioni ECG esistenti.
 
-Le registrazioni ECG vengono esportate direttamente anche come file `.edf`, che possono essere aperti nel software open source [EDFbrowser](https://www.teuniz.net/edfbrowser). Inoltre, il grafico ECG live può essere esportato come PDF su una griglia ECG in stile A4 (25 mm/s, 10 mm/mV), utile per visualizzare, condividere o stampare gli ultimi 30 secondi di ECG. Sono disponibili anche alcuni [dati ECG di esempio](/ecg-examples/examples.html) e [video dimostrativi](/demo-video/videos.html) per l’importazione in Apple Numbers ed EDFbrowser.
+Le registrazioni ECG vengono anche esportate direttamente come file `.edf`, apribili nel visualizzatore di file dell’app o nel software open source [EDFbrowser](https://www.teuniz.net/edfbrowser). L’esportazione PDF comprende gli ultimi 30 secondi dell’ECG live o un estratto selezionato dalla revisione live o da una registrazione salvata, su una griglia ECG A4 (25 mm/s, 10 mm/mV). Sono disponibili [dati ECG di esempio](/ecg-examples/examples.html) e [video dimostrativi](/demo-video/videos.html) per l’importazione in Apple Numbers ed EDFbrowser.
 
 ### DATI HR
 Viene registrato circa un valore HR (battiti medi al minuto, bpm) al secondo. Le esportazioni CSV HR includono timestamp locali e secondi trascorsi.
